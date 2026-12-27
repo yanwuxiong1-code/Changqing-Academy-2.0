@@ -1,0 +1,14 @@
+node_modules/
+*.sqlite*
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+media/*
+!media/lesson.mp4
+!media/scene*.mp4
+!media/call*.mp3
+!media/life.png
+!media/quiz.png
+.env
+*.log

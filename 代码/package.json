@@ -1,0 +1,25 @@
+{
+  "name": "changqing",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "python -m pytest",
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/cli": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "lucide-vue-next": "^1.0.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^6.4.6",
+    "vue": "^3.5.48"
+  }
+}

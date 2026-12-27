@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">常青学堂</string>
+    <string name="title_activity_main">常青学堂</string>
+    <string name="package_name">cn.changqing.academy</string>
+    <string name="custom_url_scheme">cn.changqing.academy</string>
+</resources>
